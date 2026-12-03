@@ -1,0 +1,8 @@
+services:
+  app:
+    image: kiloniner/asocial:1.0.0
+    ports:
+      - "3000"
+    volumes:
+      - asocial-data:/data
+    restart: unless-stopped
